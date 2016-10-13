@@ -35,3 +35,9 @@ git push origin HEAD
 git checkout master
 git pull
 ```
+
+### Tips
+* At any point, you can use `git status` to see changes and staged changes.  
+* Before you've added files with `git add` you can use `git diff` to see the changes between the state of the repo now and the last commit
+* If you accidentally `git add` some things you don't want, you can `git reset` to un-add them
+* If you accidentally commit things you don't want, you can `git reset --hard HEAD~` to remove the last commit
