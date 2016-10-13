@@ -41,3 +41,10 @@ git pull
 * Before you've added files with `git add` you can use `git diff` to see the changes between the state of the repo now and the last commit
 * If you accidentally `git add` some things you don't want, you can `git reset` to un-add them
 * If you accidentally commit things you don't want, you can `git reset --hard HEAD~` to remove the last commit
+
+### Oh no, I accidentally committed to master instead making a new feature branch!
+```
+git checkout -b <username>/<feature>
+git checkout master
+git reset --hard HEAD~N (N is the number of commits you added to master)
+```
