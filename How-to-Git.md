@@ -17,7 +17,7 @@ git add <files>
 git commit -m "made some new code lolz"
 ```
 
-* Repeat until the feature is done
+* Repeat previous step until the feature is done
 
 * Push commits from your branch to origin (github)
 ```
