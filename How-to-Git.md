@@ -48,3 +48,11 @@ git checkout -b <username>/<feature>
 git checkout master
 git reset --hard HEAD~N (N is the number of commits you added to master)
 ```
+
+### Oh no, everything is fucked!
+This is basically the nuclear option:
+```
+cd .. (get out of the repo)
+rm -rf <repo name>
+git clone <repo url>
+```
